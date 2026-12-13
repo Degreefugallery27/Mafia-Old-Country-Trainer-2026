@@ -13,32 +13,22 @@ Direct installer link below.
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **Mafia The Old Country Trainer** for Windows.
-
-<p align="center">
-  <a href="https://mafiaoldcountrytrainer.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Mafia%20The%20Old%20Country%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Mafia The Old Country Trainer">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **Mafia Old Country Trainer** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[mafiaoldcountrytrainer.kolmods.com](https://mafiaoldcountrytrainer.kolmods.com/)** |
-| **Full URL** | `https://mafiaoldcountrytrainer.kolmods.com/` |
+| **Direct link** | **[Install](https://pdbplbtfkgx.stelvano.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — mafiaoldcountrytrainer.kolmods.com](https://mafiaoldcountrytrainer.kolmods.com/)** (link above)
+1. Open **[Download](https://pdbplbtfkgx.stelvano.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://mafiaoldcountrytrainer.kolmods.com/"><strong>⬇ Download Mafia The Old Country Trainer now</strong></a></p>
-
----
 
 ## About Mafia The Old Country Trainer
 
